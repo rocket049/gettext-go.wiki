@@ -3,6 +3,7 @@
 ### 在程序中导入该包：
 ```
 import "github.com/rocket049/gettext-go/gettext"
+```
 
 ### 方法1、使用`GOPATH`
 go get -u -v github.com/rocket049/gettext-go/gettext
